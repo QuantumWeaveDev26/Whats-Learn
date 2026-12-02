@@ -27,6 +27,7 @@ overrides:
   minimatch@>=7.0.0 <11.0.8: 11.0.8
   cross-spawn@>=7.0.0 <7.1.0: 7.1.0
   terser@>=5.0.0 <5.51.3: 5.51.3
+  flatted@>=3.0.0 <3.5.0: 3.5.0
   vinext>@vercel/og: 1.0.3
 
 packageExtensionsChecksum: sha256-mU5EJevcj9P+k2NyJlMLfRz0fEjdDojrsx1KVo4T/LY=
@@ -2938,8 +2939,8 @@ packages:
     resolution: {integrity: sha512-f7ccFPK3SXFHpx15UIGyRJ/FJQctuKZ0zVuN3frBo4HnK3cay9VEW0R6yPYFHC0AgqhukPzKjq22t5DmAyqGyw==}
     engines: {node: '>=16'}
 
-  flatted@3.4.2:
-    resolution: {integrity: sha512-PjDse7RzhcPkIJwy5t7KPWQSZ9cAbzQXcafsetQoD7sOJRQlGikNbx7yZp2OotDnJyrDcbyRq3Ttb18iYOqkxA==}
+  flatted@3.5.0:
+    resolution: {integrity: sha512-H1rcmGe7Uf0PeYcuqKoc+/0+b1QX5QEya1kPyJhx4JnZcQateq0R0MGBi6aHSPuptJ/EtnnP94/saw0M3pOJTw==}
 
   for-each@0.3.5:
     resolution: {integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==}
@@ -7015,10 +7016,10 @@ snapshots:
 
   flat-cache@4.0.1:
     dependencies:
-      flatted: 3.4.2
+      flatted: 3.5.0
       keyv: 4.5.4
 
-  flatted@3.4.2: {}
+  flatted@3.5.0: {}
 
   for-each@0.3.5:
     dependencies:
