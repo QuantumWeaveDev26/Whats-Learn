@@ -1,17 +1,19 @@
 
 /* The WhatsLearn app palette, scoped to the app shell. */
 body:has(.wla-design-reference){background:#e7ece8}
-.wla-design-reference.wla{
- --g:#087653;--gd:#075e54;--gdd:#053f39;--ink:#172521;--mut:#405a52;--line:#d0dfd7;
- --mint:#d9fdd3;--tint:#edf7f0;--bg:#f3f0e9;
- --action-green:#087653;
- --soft-green:#d9fdd3;
+.wla{
+ --g:#075E54;--gd:#075E54;--gdd:#053f39;--ink:#172521;--mut:#405a52;--line:#d0dfd7;
+ --mint:#DCF8C6;--tint:#edf7f0;--bg:#f3f0e9;
+ --action-green:var(--gd);
+ --teal-green:#128C7E;
+ --focus-blue:#34B7F1;
+ --soft-green:var(--mint);
  background:var(--bg);
 }
 @media (min-width:560px){
  .wla-design-reference.wla{inset-block:12px;border-radius:23px;box-shadow:0 10px 38px #0c45272e}
 }
-.wla.wla-design-reference .wla-reference-brand{position:relative;isolation:isolate;flex:none;color:#fff;padding:8px 17px 6px;background:var(--gd)}
+.wla.wla-design-reference .wla-reference-brand{position:relative;isolation:isolate;flex:none;color:#fff;padding:8px 17px 6px;background:var(--action-green)}
 .wla-reference-device,.wla-reference-brand-line{display:flex;align-items:center;justify-content:space-between}
 .wla-reference-device{font-size:12px;line-height:1.2;margin:0 4px 3px}
 .wla-reference-device>span{display:flex;align-items:center;gap:4px}
@@ -30,7 +32,7 @@ body:has(.wla-design-reference){background:#e7ece8}
 }
 .wla.wla-design-reference .wla-top>div{min-width:0}
 .wla.wla-design-reference .wla-top strong{font-size:14px;font-weight:800;line-height:1.2;overflow-wrap:anywhere}
-.wla.wla-design-reference .wla-days span.today:not(.on) i{background:#c2ee9f;box-shadow:0 0 0 2px var(--bg),0 0 0 4px #5f9e68}
+.wla.wla-design-reference .wla-days span.today:not(.on) i{background:var(--soft-green);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--teal-green)}
 .wla.wla-design-reference .wla-pts{display:flex;align-items:center;flex:none;min-height:26px;border-radius:99px;gap:5px;padding:2px 9px 2px 3px;background:var(--action-green);color:#fff;font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .wla.wla-design-reference .wla-lv{padding:2px 7px;border-radius:999px;background:var(--soft-green);color:#14351c;font-size:inherit;line-height:1.3}
 .wla.wla-design-reference .wla-lv span{color:#315c19}
@@ -43,9 +45,9 @@ body:has(.wla-design-reference){background:#e7ece8}
 .wla.wla-design-reference .wla-hello .wla-muted,.wla.wla-design-reference .wla-home .wla-goal{color:var(--mut);font-size:11px;margin:2px 0}
 .wla.wla-design-reference .wla-hello .wla-streak{position:absolute;inset:0 0 auto auto;z-index:1}
 .wla.wla-design-reference .wla-hello::after{content:"";--app-art:url('/images/app-art/trophy.svg');position:absolute;inset:0 0 auto auto;width:81px;height:65px;pointer-events:none}
-.wla.wla-design-reference .wla-hero-card{border-radius:16px;padding:13px 15px;border:1px solid #17776a;background:var(--gd);box-shadow:0 4px 9px #083a2530}
-.wla.wla-design-reference .wla-home-mission .wla-hero-title{font-size:18px;line-height:1.2;max-inline-size:calc(100% - 84px)}
-.wla.wla-design-reference .wla-home-mission .wla-hero-kicker,.wla.wla-design-reference .wla-home-mission .wla-hero-sub{font-size:11px;color:#f0ffec}
+.wla.wla-design-reference .wla-hero-card{border-radius:16px;padding:13px 15px;border:1px solid #17776a;background:var(--action-green);color:#fff;box-shadow:0 4px 9px #083a2530}
+.wla.wla-design-reference .wla-home-mission .wla-hero-title{color:#fff;font-size:18px;line-height:1.2;max-inline-size:calc(100% - 84px)}
+.wla.wla-design-reference .wla-home-mission .wla-hero-kicker,.wla.wla-design-reference .wla-home-mission .wla-hero-sub{font-size:11px;color:#fff}
 .wla.wla-design-reference .wla-mission-emoji{--app-art:url('/images/app-art/marketing.svg');inset:25px 0 auto auto;width:105px;height:74px;rotate:0deg;filter:drop-shadow(0 2px 3px #05271973);font-size:0;}
 .wla.wla-design-reference .wla-home-mission[data-track=development] .wla-mission-emoji{--app-art:url('/images/app-art/development.svg');}
 .wla.wla-design-reference .wla-home-mission[data-track=filmmaking] .wla-mission-emoji{--app-art:url('/images/app-art/filmmaking.svg');}
@@ -64,23 +66,23 @@ body:has(.wla-design-reference){background:#e7ece8}
 .wla.wla-design-reference .wla-daily .wla-week small,.wla.wla-design-reference .wla-days span{font-size:10px}
 .wla.wla-design-reference .wla-daily .wla-days{margin-top:4px}
 .wla.wla-design-reference .wla-days i{width:23px;height:23px}
-.wla.wla-design-reference .wla-home-mentor{min-height:48px;padding:3px 9px 3px 4px;gap:8px;border-radius:13px;background:var(--gd);box-shadow:0 2px 7px #0b54254a}
+.wla.wla-design-reference .wla-home-mentor{min-height:48px;padding:3px 9px 3px 4px;gap:8px;border-radius:13px;background:var(--action-green);color:#fff;box-shadow:0 2px 7px #0b54254a}
 .wla.wla-design-reference .wla-home-mentor-icon{--app-art:url('/images/app-art/mentor.svg');width:61px;height:43px;background-color:transparent;font-size:0;}
 .wla.wla-design-reference .wla-home-mentor strong{font-size:13px}
-.wla.wla-design-reference .wla-home-mentor small{font-size:11px;color:#eefff0}
+.wla.wla-design-reference .wla-home-mentor small{font-size:11px;color:#fff}
 .wla.wla-design-reference .wla-home-mentor>svg{color:#123c1d;width:24px;height:24px;padding:4px;border-radius:100%;background:var(--soft-green)}
 .wla.wla-design-reference .wla-sec-head{margin:0}
 .wla.wla-design-reference .wla-carousel{margin:0;padding:0 1px 6px;gap:7px;scroll-padding:1px}
-.wla.wla-design-reference .wla-carousel .wla-ccard{flex:0 0 calc((100% - 14px)/3);min-width:0;min-height:148px;padding:8px;border:1px solid #0a642c;border-radius:11px;color:#fff;background:var(--gd);box-shadow:0 4px 6px #14613030}
-.wla.wla-design-reference .wla-carousel .wla-ccard-icon{width:26px;height:25px;background:transparent;color:var(--mint)}
+.wla.wla-design-reference .wla-carousel .wla-ccard{flex:0 0 calc((100% - 14px)/3);min-width:0;min-height:148px;padding:8px;border:1px solid #0a642c;border-radius:11px;background:var(--action-green);color:#fff;box-shadow:0 4px 6px #14613030}
+.wla.wla-design-reference .wla-carousel .wla-ccard-icon{width:26px;height:25px;background:transparent;color:#fff}
 .wla.wla-design-reference .wla-carousel .wla-ccard strong{font-size:12px;line-height:1.15;min-height:2.3em;color:#fff;overflow-wrap:anywhere}
-.wla.wla-design-reference .wla-carousel .wla-ccard small{font-size:10px;line-height:1.25;color:#edfce9}
+.wla.wla-design-reference .wla-carousel .wla-ccard small{font-size:10px;line-height:1.25;color:#fff}
 .wla.wla-design-reference .wla-carousel .wla-ccard .wla-ccard-foot{
- display:flex;align-items:center;align-self:stretch;min-height:calc(2.6em + 6px);padding:3px 5px;border-radius:5px;background:#073e25;color:#f4fff2;
+ display:flex;align-items:center;align-self:stretch;min-height:calc(2.6em + 6px);padding:3px 5px;border-radius:5px;background:var(--soft-green);color:var(--ink);
  font-size:11px;line-height:1.3;overflow-wrap:anywhere
 }
-.wla.wla-design-reference .wla-carousel .wla-cbar{flex:none;height:3px;background:#568d64}
-.wla.wla-design-reference .wla-carousel .wla-cbar span{background:var(--mint)}
+.wla.wla-design-reference .wla-carousel .wla-cbar{flex:none;height:3px;background:var(--soft-green)}
+.wla.wla-design-reference .wla-carousel .wla-cbar span{background:var(--teal-green)}
 .wla.wla-design-reference .wla-course{border:1px solid #bbd9c6;border-radius:13px;box-shadow:0 3px 6px #25633a14}
 .wla.wla-design-reference .wla-course-card{gap:5px;padding:10px 12px;background:#fff}
 .wla.wla-design-reference .wla-course-top .wla-ccard-icon{width:24px;height:24px;border-radius:6px;color:#0c6426;background:#d2f6d0}
@@ -89,7 +91,7 @@ body:has(.wla-design-reference){background:#e7ece8}
 .wla.wla-design-reference .wla-course-card .wla-course-make{margin-inline-end:68px;padding:4px 7px;border-radius:7px;background:var(--tint);font-size:12px}
 .wla.wla-design-reference .wla-course-make small{color:#152f20;letter-spacing:0}
 .wla.wla-design-reference .wla-course-meta,.wla.wla-design-reference .wla-course-status{font-size:11px}
-.wla.wla-design-reference .wla-course-card .wla-course-pill,.wla.wla-design-reference .wla-primary{background:var(--action-green);color:#fff;box-shadow:0 2px 3px #0b542842}
+.wla.wla-design-reference .wla-course-card .wla-course-pill,.wla .wla-primary:not(:disabled){background:var(--action-green);color:#fff;box-shadow:0 2px 3px #0b542842}
 .wla.wla-design-reference .wla-course-card .wla-course-pill{min-height:29px;margin-top:2px;padding:3px 9px;font-size:12px}
 .wla.wla-design-reference .wla-course-emoji{--app-art:url('/images/app-art/marketing.svg');width:91px;height:77px;inset:auto 7px 20px auto;filter:drop-shadow(0 3px 4px #2c783555);font-size:0;rotate:0deg;}
 .wla.wla-design-reference .c-ice .wla-course-emoji{--app-art:url('/images/app-art/development.svg');}
@@ -104,10 +106,10 @@ body:has(.wla-design-reference){background:#e7ece8}
 .wla.wla-design-reference .wla-today-details>strong,.wla.wla-design-reference .wla-today-details>small,.wla.wla-design-reference .wla-today-bottom>small{color:#122e1f}
 .wla.wla-design-reference .wla-today-details>strong{font-size:14px}
 .wla.wla-design-reference .wla-today-label{color:#146321}
-.wla.wla-design-reference .wla-today-play{min-height:25px;line-height:1;padding-inline:9px;color:#fff;background:var(--action-green)}
+.wla.wla-design-reference .wla-today-play{min-height:25px;line-height:1;padding-inline:9px;background:var(--action-green);color:#fff}
 .wla.wla-design-reference .wla-game-filters{scrollbar-width:none;gap:4px;padding-bottom:2px}
 .wla.wla-design-reference .wla-game-filters button{min-height:33px;padding:4px 8px;font-size:11px;background:#f9fff9}
-.wla.wla-design-reference .wla-game-filters button[aria-pressed=true]{background:var(--action-green)}
+.wla.wla-design-reference .wla-game-filters button[aria-pressed=true]{background:var(--action-green);color:#fff}
 .wla.wla-design-reference .wla-game-photo{border-radius:11px;box-shadow:0 2px 5px #0c392221}
 .wla.wla-design-reference .wla-game-photo .wla-gbody{padding:5px 7px}
 .wla.wla-design-reference .wla-challenge-links{gap:4px}
@@ -164,7 +166,7 @@ body:has(.wla-design-reference) .wla-install-go,body:has(.wla-design-reference) 
 
 .wla.wla-design-reference .wla-course-detail .wla-course-summary{
  position:relative;isolation:isolate;display:grid;gap:7px;padding:16px;
- background:radial-gradient(ellipse at 100% 100%,#227329,transparent 67%),linear-gradient(150deg,#135630,#092a1d);
+ background:var(--gd);
  color:#fff
 }
 .wla .wla-course-detail .wla-course-summary h2,.wla .wla-course-detail .wla-course-summary p{margin:0;overflow-wrap:anywhere;padding-inline-end:78px}
@@ -198,3 +200,11 @@ body:has(.wla-design-reference) .wla-install-go,body:has(.wla-design-reference) 
 .wla .wla-setup-summary>div+div{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
 .wla .wla-setup-summary dt{font-size:12px;color:var(--mut)}
 .wla .wla-setup-summary dd{margin:2px 0 0;font-weight:650;overflow-wrap:anywhere}
+
+.wla.wla-design-reference .wla-msgs p.me{background:var(--soft-green);color:var(--ink);border:1px solid var(--line)}
+.wla.wla-design-reference :focus-visible,body:has(.wla) .wla :focus-visible{outline-color:var(--focus-blue);box-shadow:0 0 0 2px var(--gd)}
+
+.wla.wla-design-reference .wla-mentor-compose>.wla-primary{background:var(--gd);color:#fff}
+
+.wla .wla-tourney,.wla .wla-tourney-teaser,.wla .wla-scene{background:var(--tint);border-color:var(--line);color:var(--gd)}
+.wla .wla-xp span,.wla .wla-progress>span{background:var(--action-green)}
