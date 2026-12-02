@@ -208,3 +208,15 @@ body:has(.wla-design-reference) .wla-install-go,body:has(.wla-design-reference) 
 
 .wla .wla-tourney,.wla .wla-tourney-teaser,.wla .wla-scene{background:var(--tint);border-color:var(--line);color:var(--gd)}
 .wla .wla-xp span,.wla .wla-progress>span{background:var(--action-green)}
+
+/* Light surfaces keep the next learning action prominent on Home. */
+.wla.wla-design-reference .wla-top{background:var(--gd);color:#fff;border-color:var(--gd)}
+.wla.wla-design-reference .wla-top .wla-pts{border:1px solid #ffffff65}
+.wla.wla-design-reference .wla-reference-brand{background:#fff;color:var(--gd);box-shadow:0 1px 0 var(--line)}
+.wla.wla-design-reference .wla-home .wla-home-mission,.wla.wla-design-reference .wla-home .wla-home-mentor,.wla.wla-design-reference .wla-home .wla-ccard{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.wla.wla-design-reference .wla-home .wla-home-mission .wla-hero-title,.wla.wla-design-reference .wla-home .wla-ccard strong{color:var(--ink)}
+.wla.wla-design-reference .wla-home .wla-home-mission :is(.wla-hero-kicker,.wla-hero-sub),.wla.wla-design-reference .wla-home .wla-home-mentor small,.wla.wla-design-reference .wla-home .wla-ccard small{color:var(--mut)}
+.wla.wla-design-reference .wla-home .wla-home-mission .wla-mint{background:var(--gd);color:#fff;box-shadow:none}
+.wla.wla-design-reference .wla-home .wla-home-mission .wla-mint::after{animation:none}
+.wla.wla-design-reference .wla-home .wla-ccard-icon{color:var(--gd)}
+.wla.wla-design-reference .wla-home .wla-ccard .wla-ccard-foot{background:var(--tint);color:var(--gd)}
